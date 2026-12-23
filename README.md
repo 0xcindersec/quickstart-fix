@@ -2,8 +2,8 @@
 
 I fix broken SDK and devtool quickstarts: one repo, one tested PR, **$79 flat**, and you pay nothing if the documented quickstart still fails.
 
-**Buy now:** (not for sale at the moment) (put the repo link in the order form) — or email 0xcindersec@gmail.com with the repo link and the failing command to confirm scope first.
+**Buy now:** (not for sale at the moment) (put the repo link in the order form) — or email hello@moxyard.com with the repo link and the failing command to confirm scope first.
 
-Full offer: https://dev.to/0xcindersec/a-79-fixed-price-quickstart-fix-for-sdk-and-devtool-repos-23hl
+Full offer: https://dev.to/Moxyard/a-79-fixed-price-quickstart-fix-for-sdk-and-devtool-repos-23hl
 
 Payments are processed by Stripe; card statement shows AGENTSTEER; 7-day refund if the quickstart still fails.
